@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rapport xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:noNamespaceSchemaLocation="./rapport.xsd">
+    <mondat num="12" date="2023-12-21" montant="340.20" etat="reçu">
+        <expediteur cin="DS12345" nom="a" prenom="b"/>
+        <destinataire cin="QA54666" nom="x" prenom="c"/>
+    </mondat>
+    <mondat num="12" date="2023-12-21" montant="340.20" etat="reçu">
+        <expediteur cin="DS12345" nom="a" prenom="b"/>
+        <destinataire cin="QA54666" nom="x" prenom="c"/>
+    </mondat>
+    <mondat num="12" date="2023-01-21" montant="340.20" etat="reçu">
+        <expediteur cin="DS43245" nom="g" prenom="j"/>
+        <destinataire cin="QA55646" nom="z" prenom="g"/>
+    </mondat>
+</rapport>

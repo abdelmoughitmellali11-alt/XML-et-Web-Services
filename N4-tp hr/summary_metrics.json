@@ -1,0 +1,103 @@
+{
+  "total_employees": 22211,
+  "active_employees": 19987,
+  "terminated_employees": 2224,
+  "termination_rate_pct": 10.01,
+  "avg_age": 38.2,
+  "remote_employees": 5496,
+  "remote_rate_pct": 24.74,
+  "data_status_mismatch": 3964,
+  "top_departments": [
+    [
+      "Engineering",
+      6686
+    ],
+    [
+      "Accounting",
+      3333
+    ],
+    [
+      "Sales",
+      1832
+    ],
+    [
+      "Human Resources",
+      1807
+    ],
+    [
+      "Training",
+      1691
+    ],
+    [
+      "Services",
+      1685
+    ],
+    [
+      "Business Development",
+      1641
+    ],
+    [
+      "Research and Development",
+      1084
+    ],
+    [
+      "Support",
+      954
+    ],
+    [
+      "Product Management",
+      641
+    ],
+    [
+      "Marketing",
+      494
+    ],
+    [
+      "Legal",
+      311
+    ],
+    [
+      "Auditing",
+      52
+    ]
+  ],
+  "top_states": [
+    [
+      "Ohio",
+      18024
+    ],
+    [
+      "Pennsylvania",
+      1114
+    ],
+    [
+      "Illinois",
+      868
+    ],
+    [
+      "Indiana",
+      699
+    ],
+    [
+      "Michigan",
+      673
+    ],
+    [
+      "Kentucky",
+      451
+    ],
+    [
+      "Wisconsin",
+      382
+    ]
+  ],
+  "gender": {
+    "Male": 11286,
+    "Female": 10320,
+    "Non-Conforming": 605
+  },
+  "work_location": {
+    "HQ": 16715,
+    "Remote": 5496
+  }
+}
